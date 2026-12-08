@@ -1,0 +1,12 @@
+# Entorno virtual (se reconstruye con requirements.txt)
+.venv/
+
+# Caché que Python genera al ejecutar
+__pycache__/
+*.pyc
+
+# Configuración local de PyCharm
+.idea/
+
+# Datos pesados (los agregaremos en la Fase 2)
+data/
